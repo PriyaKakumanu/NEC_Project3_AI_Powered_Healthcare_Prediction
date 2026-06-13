@@ -1,7 +1,6 @@
 # AI-Powered Healthcare Prediction & Resource Management System
 
-Live Application:https://nec-crt-project3-healthcare-prediction.onrender.com
-
+Live Application:https://nec-project3-ai-powered-healthcare.onrender.com
 Streamlit dashboard for healthcare prediction, patient management, resource planning, and AI-assisted clinical operations.
 
 ## Features
